@@ -1,0 +1,246 @@
+{
+  "success": true,
+  "updatedAt": "2026-05-29T09:30:00+08:00",
+  "data": [
+    {
+      "source": "weibo",
+      "name": "微博热搜",
+      "logo": "/logos/weibo.svg",
+      "items": [
+        {
+          "rank": 1,
+          "title": "某知名演员新剧口碑爆棚，播出首日收视率破纪录",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9F%90%E6%BC%94%E5%91%98%E6%96%B0%E5%89%A7%23",
+          "hot": 5201314,
+          "trend": "up",
+          "isNew": false
+        },
+        {
+          "rank": 2,
+          "title": "AI 生成视频工具再升级，普通人也能零门槛做大片",
+          "url": "https://s.weibo.com/weibo?q=%23AI%E7%94%9F%E6%88%90%E8%A7%86%E9%A2%91%23",
+          "hot": 4102000,
+          "trend": "up",
+          "isNew": true
+        },
+        {
+          "rank": 3,
+          "title": "多地暴雨红色预警，防汛应急响应升至二级",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%9A%B4%E9%9B%A8%E9%A2%84%E8%AD%A6%23",
+          "hot": 3850000,
+          "trend": "stable"
+        },
+        {
+          "rank": 4,
+          "title": "某科技巨头发布新款 AR 眼镜，售价仅 2999",
+          "url": "https://s.weibo.com/weibo?q=%23AR%E7%9C%BC%E9%95%9C%23",
+          "hot": 3102000,
+          "trend": "up",
+          "isNew": true
+        },
+        {
+          "rank": 5,
+          "title": "高考倒计时 10 天，各地考生备考状态引发热议",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%AB%98%E8%80%83%E5%80%92%E8%AE%A1%E6%97%B6%23",
+          "hot": 2980000,
+          "trend": "up"
+        },
+        {
+          "rank": 6,
+          "title": "某明星深夜发文道歉，粉丝评论区两极分化",
+          "url": "https://s.weibo.com/weibo?q=%23%E6%98%8E%E6%98%9F%E9%81%93%E6%AD%89%23",
+          "hot": 2560000,
+          "trend": "down"
+        },
+        {
+          "rank": 7,
+          "title": "国产大飞机 C919 累计安全运营突破 2 万小时",
+          "url": "https://s.weibo.com/weibo?q=%23C919%23",
+          "hot": 2200000,
+          "trend": "stable"
+        },
+        {
+          "rank": 8,
+          "title": "小区物业费涨价引发业主维权，多方协商中",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%89%A9%E4%B8%9A%E8%B4%B9%E6%B6%A8%E4%BB%B7%23",
+          "hot": 1890000,
+          "trend": "up"
+        },
+        {
+          "rank": 9,
+          "title": "某综艺节目嘉宾阵容曝光，网友直呼梦幻联动",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%BB%BC%E8%89%BA%E5%98%89%E5%AE%BE%23",
+          "hot": 1650000,
+          "trend": "up",
+          "isNew": true
+        },
+        {
+          "rank": 10,
+          "title": "夏天到了，「雪糕刺客」又上线，网友吐槽价格离谱",
+          "url": "https://s.weibo.com/weibo?q=%23%E9%9B%AA%E7%B3%95%E5%88%BA%E5%AE%A2%23",
+          "hot": 1420000,
+          "trend": "stable"
+        }
+      ]
+    },
+    {
+      "source": "zhihu",
+      "name": "知乎热榜",
+      "logo": "/logos/zhihu.svg",
+      "items": [
+        {
+          "rank": 1,
+          "title": "如何看待 AI 生成视频工具对影视行业的冲击？",
+          "url": "https://www.zhihu.com/question/10000001",
+          "hot": 5800,
+          "trend": "up"
+        },
+        {
+          "rank": 2,
+          "title": "国产 AR 眼镜卖 2999 是什么水平？值不值得入手？",
+          "url": "https://www.zhihu.com/question/10000002",
+          "hot": 4200,
+          "trend": "up",
+          "isNew": true
+        },
+        {
+          "rank": 3,
+          "title": "C919 的运营数据说明了什么？中国大飞机产业前景如何？",
+          "url": "https://www.zhihu.com/question/10000003",
+          "hot": 3100,
+          "trend": "stable"
+        },
+        {
+          "rank": 4,
+          "title": "为什么现在的综艺越来越不好看了？有哪些值得看的？",
+          "url": "https://www.zhihu.com/question/10000004",
+          "hot": 2800,
+          "trend": "up"
+        },
+        {
+          "rank": 5,
+          "title": "有什么好的副业推荐？月入过万的那种靠谱吗？",
+          "url": "https://www.zhihu.com/question/10000005",
+          "hot": 2500,
+          "trend": "down"
+        },
+        {
+          "rank": 6,
+          "title": "2026年高考，有哪些值得关注的变化和趋势？",
+          "url": "https://www.zhihu.com/question/10000006",
+          "hot": 2200,
+          "trend": "up"
+        },
+        {
+          "rank": 7,
+          "title": "物业费到底该不该涨？业主维权有法律依据吗？",
+          "url": "https://www.zhihu.com/question/10000007",
+          "hot": 1900,
+          "trend": "up",
+          "isNew": true
+        },
+        {
+          "rank": 8,
+          "title": "工作三年，攒了 30 万，是先买房还是继续攒钱？",
+          "url": "https://www.zhihu.com/question/10000008",
+          "hot": 1700,
+          "trend": "stable"
+        },
+        {
+          "rank": 9,
+          "title": "暴雨防汛期间，普通人应该做哪些准备？",
+          "url": "https://www.zhihu.com/question/10000009",
+          "hot": 1500,
+          "trend": "up"
+        },
+        {
+          "rank": 10,
+          "title": "有哪些适合夏天的美食推荐？一人一个私藏清单",
+          "url": "https://www.zhihu.com/question/10000010",
+          "hot": 1300,
+          "trend": "stable"
+        }
+      ]
+    },
+    {
+      "source": "bilibili",
+      "name": "B站热搜",
+      "logo": "/logos/bilibili.svg",
+      "items": [
+        {
+          "rank": 1,
+          "title": "【开箱】2999 的 AR 眼镜到底能不能打？第一视角实测",
+          "url": "https://search.bilibili.com/all?keyword=AR%E7%9C%BC%E9%95%9C%E5%BC%80%E7%AE%B1",
+          "hot": 3500000,
+          "trend": "up",
+          "isNew": true
+        },
+        {
+          "rank": 2,
+          "title": "用 AI 工具翻拍《让子弹飞》经典片段，全网炸了",
+          "url": "https://search.bilibili.com/all?keyword=AI%E7%BF%BB%E6%8B%8D%E8%AE%A9%E5%AD%90%E5%BC%B9%E9%A3%9E",
+          "hot": 2800000,
+          "trend": "up"
+        },
+        {
+          "rank": 3,
+          "title": "【2026高考】最后十天怎么复习？985学霸干货分享",
+          "url": "https://search.bilibili.com/all?keyword=%E9%AB%98%E8%80%83%E5%A4%8D%E4%B9%A0",
+          "hot": 2100000,
+          "trend": "up"
+        },
+        {
+          "rank": 4,
+          "title": "暴雨天在家能做啥？这 5 个低成本爱好爽到飞起",
+          "url": "https://search.bilibili.com/all?keyword=%E6%9A%B4%E9%9B%A8%E5%A4%A9%E5%9C%A8%E5%AE%B6",
+          "hot": 1800000,
+          "trend": "up",
+          "isNew": true
+        },
+        {
+          "rank": 5,
+          "title": "某演员新剧演技分析：为什么这次所有人都说好？",
+          "url": "https://search.bilibili.com/all?keyword=%E6%BC%94%E6%8A%80%E5%88%86%E6%9E%90",
+          "hot": 1600000,
+          "trend": "stable"
+        },
+        {
+          "rank": 6,
+          "title": "雪糕刺客避坑指南！10款超市雪糕横评实测",
+          "url": "https://search.bilibili.com/all?keyword=%E9%9B%AA%E7%B3%95%E8%AF%84%E6%B5%8B",
+          "hot": 1400000,
+          "trend": "up"
+        },
+        {
+          "rank": 7,
+          "title": "【教程】零基础学 AI 绘画，三天接单变现",
+          "url": "https://search.bilibili.com/all?keyword=AI%E7%BB%98%E7%94%BB%E6%95%99%E7%A8%8B",
+          "hot": 1200000,
+          "trend": "stable"
+        },
+        {
+          "rank": 8,
+          "title": "国产大飞机 C919 餐食测评，飞机餐天花板？",
+          "url": "https://search.bilibili.com/all?keyword=C919%E9%A4%90%E9%A3%9F",
+          "hot": 980000,
+          "trend": "up"
+        },
+        {
+          "rank": 9,
+          "title": "30岁程序员裸辞做自媒体，月入 5 万经验分享",
+          "url": "https://search.bilibili.com/all?keyword=%E8%87%AA%E5%AA%92%E4%BD%93%E7%BB%8F%E9%AA%8C",
+          "hot": 850000,
+          "trend": "up",
+          "isNew": true
+        },
+        {
+          "rank": 10,
+          "title": "【纪录片】探秘 C919 制造工厂，每一颗螺丝都是中国造",
+          "url": "https://search.bilibili.com/all?keyword=C919%E5%88%B6%E9%80%A0",
+          "hot": 720000,
+          "trend": "stable"
+        }
+      ]
+    }
+  ]
+}

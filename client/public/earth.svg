@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <!-- 模糊滤镜 -->
+    <filter id="blur">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+
+    <!-- 海洋渐变 -->
+    <radialGradient id="ocean" cx="35%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#4da6ff"/>
+      <stop offset="35%" stop-color="#1a8cff"/>
+      <stop offset="65%" stop-color="#0066cc"/>
+      <stop offset="100%" stop-color="#003d80"/>
+    </radialGradient>
+
+    <!-- 大气光晕 -->
+    <radialGradient id="atmosphere" cx="50%" cy="50%" r="50%">
+      <stop offset="85%" stop-color="transparent"/>
+      <stop offset="92%" stop-color="rgba(130,200,255,0.15)"/>
+      <stop offset="97%" stop-color="rgba(130,200,255,0.3)"/>
+      <stop offset="100%" stop-color="rgba(130,200,255,0.05)"/>
+    </radialGradient>
+
+    <!-- 陆地渐变 -->
+    <radialGradient id="land" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#5cb85c"/>
+      <stop offset="40%" stop-color="#3d8b3d"/>
+      <stop offset="100%" stop-color="#2d6b2d"/>
+    </radialGradient>
+
+    <!-- 暗面阴影 -->
+    <radialGradient id="shadow" cx="70%" cy="30%" r="55%">
+      <stop offset="0%" stop-color="transparent"/>
+      <stop offset="55%" stop-color="transparent"/>
+      <stop offset="85%" stop-color="rgba(0,0,30,0.4)"/>
+      <stop offset="100%" stop-color="rgba(0,0,30,0.7)"/>
+    </radialGradient>
+
+    <!-- 高光 -->
+    <radialGradient id="highlight" cx="30%" cy="25%" r="30%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.35)"/>
+      <stop offset="50%" stop-color="rgba(255,255,255,0.1)"/>
+      <stop offset="100%" stop-color="transparent"/>
+    </radialGradient>
+
+    <!-- 裁剪圆 -->
+    <clipPath id="globe-clip">
+      <circle cx="200" cy="200" r="190"/>
+    </clipPath>
+  </defs>
+
+  <!-- 外发光 -->
+  <circle cx="200" cy="200" r="210" fill="none" stroke="rgba(100,180,255,0.12)" stroke-width="40" filter="url(#blur)"/>
+
+  <!-- 地球本体 -->
+  <circle cx="200" cy="200" r="190" fill="url(#ocean)"/>
+
+  <!-- 大陆 — 剪裁内 -->
+  <g clip-path="url(#globe-clip)" opacity="0.85">
+    <!-- 北美洲 -->
+    <path d="M80,80 Q100,60 140,55 Q170,50 190,75 Q210,55 230,70 Q250,85 240,110 Q235,130 200,135 Q160,140 120,130 Q85,120 80,80Z" fill="#5cb85c"/>
+    <!-- 格陵兰 -->
+    <ellipse cx="170" cy="48" rx="22" ry="30" fill="#e8f5e8" opacity="0.7"/>
+
+    <!-- 南美洲 -->
+    <path d="M130,200 Q140,180 155,185 Q170,195 165,240 Q160,280 145,310 Q135,320 130,300 Q125,270 125,240 Q122,215 130,200Z" fill="#5cb85c"/>
+
+    <!-- 欧洲 -->
+    <path d="M220,60 Q235,55 255,58 Q275,62 285,80 Q290,95 280,115 Q265,130 245,128 Q230,120 220,100 Q215,80 220,60Z" fill="#7ec87e"/>
+
+    <!-- 非洲 -->
+    <path d="M225,140 Q240,135 255,145 Q275,165 270,210 Q265,250 250,280 Q240,295 235,275 Q225,240 220,190 Q218,160 225,140Z" fill="#6abf6a"/>
+
+    <!-- 亚洲 (大块) -->
+    <path d="M280,55 Q310,50 340,70 Q365,85 370,130 Q372,170 355,200 Q340,220 320,200 Q305,180 295,160 Q280,130 275,100 Q272,75 280,55Z" fill="#8ccf8c"/>
+
+    <!-- 印度 -->
+    <path d="M310,175 Q325,180 330,210 Q335,240 320,250 Q310,235 305,210 Q303,190 310,175Z" fill="#7ec87e"/>
+
+    <!-- 东南亚群岛 -->
+    <ellipse cx="345" cy="195" rx="12" ry="8" fill="#7ec87e" transform="rotate(-20,345,195)"/>
+    <ellipse cx="355" cy="210" rx="8" ry="5" fill="#6abf6a" transform="rotate(-30,355,210)"/>
+    <ellipse cx="350" cy="220" rx="6" ry="3" fill="#5cb85c"/>
+
+    <!-- 日本 -->
+    <ellipse cx="365" cy="155" rx="5" ry="15" fill="#8ccf8c" transform="rotate(15,365,155)"/>
+
+    <!-- 澳大利亚 -->
+    <path d="M340,270 Q355,265 365,275 Q375,290 370,310 Q360,325 345,320 Q330,315 325,295 Q320,280 340,270Z" fill="#d4a054"/>
+
+    <!-- 新西兰 -->
+    <ellipse cx="372" cy="335" rx="4" ry="9" fill="#6abf6a" transform="rotate(30,372,335)"/>
+
+    <!-- 南极洲 -->
+    <path d="M60,360 Q120,340 200,338 Q280,340 340,360 Q340,375 280,380 Q200,385 120,380 Q60,375 60,360Z" fill="#e8f5e8" opacity="0.6"/>
+
+    <!-- 云层 -->
+    <path d="M100,100 Q130,95 160,105" stroke="rgba(255,255,255,0.2)" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path d="M230,50 Q260,45 290,55" stroke="rgba(255,255,255,0.15)" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <path d="M140,230 Q160,225 180,235" stroke="rgba(255,255,255,0.15)" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M260,280 Q280,275 300,285" stroke="rgba(255,255,255,0.12)" stroke-width="4" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <!-- 暗面阴影 -->
+  <circle cx="200" cy="200" r="190" fill="url(#shadow)"/>
+
+  <!-- 高光面 -->
+  <circle cx="200" cy="200" r="190" fill="url(#highlight)"/>
+
+  <!-- 大气层 -->
+  <circle cx="200" cy="200" r="192" fill="none" stroke="rgba(130,200,255,0.18)" stroke-width="4"/>
+  <circle cx="200" cy="200" r="196" fill="none" stroke="rgba(130,200,255,0.08)" stroke-width="2"/>
+</svg>
